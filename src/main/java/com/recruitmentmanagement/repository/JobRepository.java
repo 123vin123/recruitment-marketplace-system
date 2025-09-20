@@ -1,0 +1,10 @@
+package com.recruitmentmanagement.repository;
+
+import com.recruitmentmanagement.entities.Job;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface JobRepository extends JpaRepository<Job, Long> {
+    List<Job> findByOrganization_Id(Long organizationId);
+}
